@@ -4,7 +4,7 @@ To do that, simply add `/// <reference path="angular-1.0.d.ts" />` at the top of
 
 That will make available to your code all interfaces AngularJS' main module **ng** implements, as well as the **AUTO** module.
 
-If you are including other AngularJS' modules in your code, like **ngResource**, just like you needed to include the additional module implementation file in your code, _angular-resource.js_, you will also need to reference the definitions file related to that module. Your code would then have the following definition files reference:
+If you are including other AngularJS' modules in your code, like **ngResource**, just like you needed to include the additional module implementation file in your code, _angular-resource.js_, you will also need to reference the definitions file related to that module. Your code would then have the following definitions files reference:
 
     /// <reference path="angular-1.0.d.ts" />
     /// <reference path="angular-resource-1.0.d.ts" />
