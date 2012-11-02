@@ -68,7 +68,7 @@ TypeScript allows for static checking. Among other obvious things, that means yo
 Consider the following ordinary code:
 
     function Controller($scope) {        
-        $broadcast('myEvent');
+        $scope.$broadcast('myEvent');
         $scope.title = 'Yabadabadu';
     }
 
@@ -77,7 +77,7 @@ That will not produce any compilation error because the compiler does not know t
 Now consider this:
 
     function Controller($scope: ng.IScope) {
-        $broadcast('myEvent');
+        $scope.$broadcast('myEvent');
         $scope.title = 'Yabadabadu';
     }
 
@@ -90,7 +90,7 @@ Since you are augmenting the $scope object, you should let the compiler know wha
     }
     
     function Controller($scope: ng.ICustomScope) {
-        $broadcast('myEvent');
+        $scope.$broadcast('myEvent');
         $scope.title = 'Yabadabadu';
     }
 
