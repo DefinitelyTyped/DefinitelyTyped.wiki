@@ -52,7 +52,7 @@ All known services interfaces have been defined, and were named using the follow
 
 **I + 'ServiceName' + 'Service'**
 
-So, for instance, the **$parse** has it's interface defined as **ng.IParseService**.
+So, for instance, the **$parse** service has it's interface defined as **ng.IParseService**.
 
 Service providers, by the same logic, follow this convention:
 
