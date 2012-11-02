@@ -46,9 +46,9 @@ Bellow is an example of how to use the interfaces:
 
 ## Services and other injectables
 
-AngularJS makes vast use of what it calls "injectable" functions. To put it simple, in AngularJS you are constantly annotation your implementations with service names that are going to be provided as arguments automagically during invocation.
+AngularJS makes vast use of what it calls "injectable" functions. To put it simple, in AngularJS you are constantly annotating your functions and constructors with their dependencies, services that are going to be provided as arguments automagically during invocation.
 
-All services interfaces have been defined, and were named using the following convention:
+All known services interfaces have been defined, and were named using the following convention:
 
 **I + 'ServiceName' + 'Service'**
 
