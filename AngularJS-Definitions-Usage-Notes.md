@@ -2,7 +2,7 @@
 
 To do that, simply add `/// <reference path="angular-1.0.d.ts" />` at the top of your code.
 
-That will make available to your code all interfaces AngularJS' main module **ng** implements.
+That will make available to your code all interfaces AngularJS' main module **ng** implements, as well as the **AUTO** module.
 
 If you are including other AngularJS' modules in your code, like **ngResource**, like you needed to include the additional module implementation file, _angular-resource.js_, you will also need to reference the definitions file related to that module. Your code would then have the following definition files reference:
 
