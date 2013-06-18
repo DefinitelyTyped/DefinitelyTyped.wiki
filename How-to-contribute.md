@@ -29,7 +29,7 @@ To ensure the quality of `DefinitelyTyped` repository, the typings must meet the
 > [Here](https://github.com/borisyankov/DefinitelyTyped/blob/master/backbone/backbone-tests.ts) you can see a real test file.
 
 * Be careful to use a module to avoid conflicts to your internal interfaces and the interfaces from another typings.
-> The [`jQuery.bbq` typing](https://github.com/borisyankov/DefinitelyTyped/blob/master/jquery.bbq/jquery.bbq.d.ts) have the interfaces in a module named `JQueryBbq`
+> The [`jQuery.bbq` typing](https://github.com/borisyankov/DefinitelyTyped/blob/master/jquery.bbq/jquery.bbq.d.ts) has the interfaces in a module named `JQueryBbq`
 Example:
 ```
     module JQueryBbq {
