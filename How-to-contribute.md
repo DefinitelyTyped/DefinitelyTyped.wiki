@@ -25,7 +25,7 @@ To ensure the quality of `DefinitelyTyped` repository, the typings must meet the
 
 * The typing must have tests. These tests must be in a files called `library-tests.ts`. They are not runnable, in the TDD way. They contain code that should compile with no errors, usually taken from the documentation samples of the library.
 
-> Example: `backbone.d.ts` have a test file named `backbone-tests.ts`
+> Example: `backbone.d.ts` has a test file named `backbone-tests.ts`
 > [Here](https://github.com/borisyankov/DefinitelyTyped/blob/master/backbone/backbone-tests.ts) you can see a real test file.
 
 * Be careful to use a module to avoid conflicts to your internal interfaces and the interfaces from another typings.
