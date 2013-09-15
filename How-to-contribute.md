@@ -31,16 +31,16 @@ To ensure the quality of `DefinitelyTyped` repository, the typings must meet the
 * Be careful to use a module to avoid conflicts to your internal interfaces and the interfaces from another typings.
 > The [`jQuery.bbq` typing](https://github.com/borisyankov/DefinitelyTyped/blob/master/jquery.bbq/jquery.bbq.d.ts) has the interfaces in a module named `JQueryBbq`
 Example:
-```
+```javascript
     module JQueryBbq {
         interface JQuery {
-            \\...
+            //...
         }
-        \\...
+        //...
     }
     interface JQueryStatic {
         bbq: JQueryBbq.JQuery;
-        \\...
+        //...
     }
 ```
 
