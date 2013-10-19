@@ -28,6 +28,9 @@ To ensure the quality of `DefinitelyTyped` repository, the typings must meet the
 > Example: `backbone.d.ts` has a test file named `backbone-tests.ts`
 > [Here](https://github.com/borisyankov/DefinitelyTyped/blob/master/backbone/backbone-tests.ts) you can see a real test file.
 
+* Check your code. run `npm test` before send pull request.
+    * If test failed. try with `tsc --noImplicitAny your/code.d.ts`. fix your code or add `your/code.d.ts.tscparams`.
+
 * Be careful to use a module to avoid conflicts to your internal interfaces and the interfaces from another typings.
 > The [`jQuery.bbq` typing](https://github.com/borisyankov/DefinitelyTyped/blob/master/jquery.bbq/jquery.bbq.d.ts) has the interfaces in a module named `JQueryBbq`
 Example:
