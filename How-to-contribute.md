@@ -60,4 +60,24 @@ Example:
 > Example: 
 > * [Ace Cloud9 Editor](http://ace.ajax.org/) (by [Diullei Gomes](https://github.com/Diullei))
 
+## Pull Requests FAQ
+This is general guidance to answer common questions.
+
+#### Getting latest upstream changes 
+You don't need to do this unless we request you to do so. 
+
+Initially make sure you have DT added as an upstream remote in your fork. Do this by : 
+```
+git remote add upstream https://github.com/borisyankov/DefinitelyTyped.git
+```
+
+Now whenever you want the latest changes from DT added to your local branch just run these two commands : 
+```
+git fetch upstream
+# Fetches any new changes from DefinitelyTyped
+git merge upstream/master
+# Merges any changes fetched into your working files
+```
+
+
 Thanks for contributing!
