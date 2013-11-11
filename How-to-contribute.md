@@ -37,6 +37,8 @@ To ensure the quality of `DefinitelyTyped` repository, the typings must meet the
 * Check your code. run `npm test` before send pull request.
     * If test failed. try with `tsc --noImplicitAny your/code.d.ts`. fix your code or add `your/code.d.ts.tscparams`.
 
+If you need to use `tscparams` note that the contents of tscparams should be quoted. i.e. "" e.g. https://github.com/borisyankov/DefinitelyTyped/blob/master/ace/all-tests.ts.tscparams
+
 #### Namespacing
 * Be careful to use a module to avoid conflicts to your internal interfaces and the interfaces from another typings.
 > The [`jQuery.bbq` typing](https://github.com/borisyankov/DefinitelyTyped/blob/master/jquery.bbq/jquery.bbq.d.ts) has the interfaces in a module named `JQueryBbq`
