@@ -1,7 +1,10 @@
+## Quality Criteria
 To ensure the quality of `DefinitelyTyped` repository, the typings must meet the following criteria:
 
+#### Version
 * Definition files should be called `library.d.ts`. In case there are multiple versions supported, the latest one will be without a version number in the file name. Older versions will be in the form of `library-1.0.d.ts`.
 
+#### Header
 * The typing must have a header with the following format:
 
 ```
@@ -17,12 +20,15 @@ To ensure the quality of `DefinitelyTyped` repository, the typings must meet the
 	// Project: http://backbonejs.org/
 	// Definitions by: Boris Yankov <https://github.com/borisyankov/>
 	// Definitions: https://github.com/borisyankov/DefinitelyTyped	
-	
+
+#### Location	
 * The typing must be placed in a folder. The folder name must be similar to library name.
 > Example: `qunit.d.ts` in in a folder named `qunit`
 
+#### Documentation
 * Take advantage of TypeScript [JSDoc support](http://blogs.msdn.com/b/typescript/archive/2013/01/21/announcing-typescript-0-8-2.aspx).
 
+#### Tests
 * The typing must have tests. These tests must be in a files called `library-tests.ts`. They are not runnable, in the TDD way. They contain code that should compile with no errors, usually taken from the documentation samples of the library.
 
 > Example: `backbone.d.ts` has a test file named `backbone-tests.ts`
@@ -31,6 +37,7 @@ To ensure the quality of `DefinitelyTyped` repository, the typings must meet the
 * Check your code. run `npm test` before send pull request.
     * If test failed. try with `tsc --noImplicitAny your/code.d.ts`. fix your code or add `your/code.d.ts.tscparams`.
 
+#### Namespacing
 * Be careful to use a module to avoid conflicts to your internal interfaces and the interfaces from another typings.
 > The [`jQuery.bbq` typing](https://github.com/borisyankov/DefinitelyTyped/blob/master/jquery.bbq/jquery.bbq.d.ts) has the interfaces in a module named `JQueryBbq`
 Example:
@@ -47,6 +54,7 @@ Example:
     }
 ```
 
+#### Readme
 * Update the README file to put a reference to your definition with the following style:
 ``* [LIBRARY NAME WITH LINK]  (by [AUTHOR NAME WITH LINK])``
 > Example: 
