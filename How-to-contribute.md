@@ -81,5 +81,7 @@ git merge upstream/master
 # Merges any changes fetched into your working files
 ```
 
+#### Broken Build
+If tests fail and you know how to fix them, just add a commit to fix that error in your local branch. The Pull Request will update automatically and tests will run again.
 
 Thanks for contributing!
