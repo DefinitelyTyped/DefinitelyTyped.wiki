@@ -4,6 +4,10 @@ DefinitelyTyped is a community site created by [Boris Yankov](/borisyankov) to s
 
 A TypeScript declaration file is way of defining the types, functions and parameters in an external third-party JavaScript library. By using a declaration file in your TypeScript code will enable Intellisense and type checking against the external library you are using.
 
+## How-to-contribute
+
+See the [guide](wiki/How-to-contribute)
+
 ## Usage Notes
 
 [AngularJS Definitions Usage Notes](wiki/AngularJS-Definitions-Usage-Notes)
