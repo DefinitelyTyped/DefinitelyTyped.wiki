@@ -6,7 +6,7 @@ A TypeScript declaration file is way of defining the types, functions and parame
 
 ## How-to-contribute
 
-See the [guide](wiki/How-to-contribute)
+See the [guide](wiki/How-to-contribute).
 
 ## Usage Notes
 
