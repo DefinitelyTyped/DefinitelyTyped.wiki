@@ -8,8 +8,6 @@ A TypeScript declaration file is way of defining the types, functions and parame
 
 Please see the [contribution guide](wiki/How-to-contribute) for information on how to contribute to this project.
 
-See the [guide](wiki/How-to-contribute).
-
 ## Usage Notes
 
 [AngularJS Definitions Usage Notes](wiki/AngularJS-Definitions-Usage-Notes)
