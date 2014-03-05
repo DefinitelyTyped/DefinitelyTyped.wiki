@@ -17,9 +17,9 @@ To ensure the quality of `DefinitelyTyped` repository, the typings must meet the
 > Example:
 
     // Type definitions for Backbone 0.9.10
-	// Project: http://backbonejs.org/
-	// Definitions by: Boris Yankov <https://github.com/borisyankov/>
-	// Definitions: https://github.com/borisyankov/DefinitelyTyped	
+    // Project: http://backbonejs.org/
+    // Definitions by: Boris Yankov <https://github.com/borisyankov/>
+    // Definitions: https://github.com/borisyankov/DefinitelyTyped	
 
 #### Location	
 * The typing must be placed in a folder. The folder name must be similar to library name.
