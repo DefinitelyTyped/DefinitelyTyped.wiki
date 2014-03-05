@@ -43,8 +43,11 @@ If you need to use `tscparams` note that the contents of tscparams should be quo
 
 #### Namespacing
 * Be careful to use a module to avoid conflicts to your internal interfaces and the interfaces from another typings.
+
 > The [`jQuery.bbq` typing](https://github.com/borisyankov/DefinitelyTyped/blob/master/jquery.bbq/jquery.bbq.d.ts) has the interfaces in a module named `JQueryBbq`
+
 Example:
+
 ```javascript
     module JQueryBbq {
         interface JQuery {
@@ -60,7 +63,9 @@ Example:
 
 #### Readme
 * Update the README file to put a reference to your definition with the following style:
+
 ``* [LIBRARY NAME WITH LINK]  (by [AUTHOR NAME WITH LINK])``
+
 > Example: 
 > * [Ace Cloud9 Editor](http://ace.ajax.org/) (by [Diullei Gomes](https://github.com/Diullei))
 
