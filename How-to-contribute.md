@@ -34,8 +34,10 @@ To ensure the quality of `DefinitelyTyped` repository, the typings must meet the
 > Example: `backbone.d.ts` has a test file named `backbone-tests.ts`
 > [Here](https://github.com/borisyankov/DefinitelyTyped/blob/master/backbone/backbone-tests.ts) you can see a real test file.
 
-* Check your code. run `npm test` before send pull request.
-    * If test failed. try with `tsc --noImplicitAny your/code.d.ts`. fix your code or add `your/code.d.ts.tscparams`.
+* Check your code. Run `npm test` before sending your pull request.
+    * Tests must be run from the DefinitelyTyped project's root directory.
+    * You'll need to run `npm update` once to download the packages required by the test suite.
+    * If test fail try recompiling your code using `tsc --noImplicitAny your/code.d.ts` to show where the typings leak `any`. Fix your code or add `your/code.d.ts.tscparams`.
 
 If you need to use `tscparams` note that the contents of tscparams should be quoted. i.e. "" e.g. https://github.com/borisyankov/DefinitelyTyped/blob/master/ace/all-tests.ts.tscparams
 
