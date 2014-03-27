@@ -1,6 +1,6 @@
 ## Creating a definition file:
 
-The official TypeScript wiki on codeplex.com has a [great article](https://typescript.codeplex.com/wikipage?title=Writing%20Definition%20%28.d.ts%29%20Files) on how to write a good type declaration file. It is recommended you read this as it covers some important choices and considerations.
+The official TypeScript wiki on codeplex.com has a [great article](https://typescript.codeplex.com/wikipage?title=Writing%20Definition%20%28.d.ts%29%20Files) on how to write a good type declaration file. It is recommended you read this as it covers some important choices.
 
 ## Quality Criteria
 To ensure the quality of `DefinitelyTyped` repository, the typings must meet the following criteria:
@@ -93,14 +93,14 @@ git merge upstream/master
 ```
 
 #### Broken Build
-If tests fail and you know how to fix them, just add a commit to fix that error in your local branch. The Pull Request will update automatically and tests will run again.
+If tests fail and you know how to fix them, just add a commit to fix that error in your local branch and push it to your DT fork. If the Pull Request uses the same branch it will be update automatically and the tests will run again.
 
-If you need many tries to make it work then please flatten your commits so the history is moderately clean (please cleanup the commit message). You could `git push --force` (*careful!*) the flat commit over your earlier commits in the same branch and the PR will be automatically updated.
+If you need multiple tries to make it work then please flatten your commits so the history is moderately clean (please also minimise the commit message). You could `git push --force` (*careful!*) the flat commit over your earlier commits in the same branch and the PR will be automatically updated.
 
 #### Multiple contributions
 It is recommended to split your contributions for different JS packages into their own git branches so you can have multiple pending PR's.
 
-### Travis CI for your DT fork
+#### Travis CI for your DT fork
 You can now also enable Travis for your DT fork. Go to the [Travis CI website](https://travis-ci.org/) and sing-up for free if you haven't yet. Then go to your [account](https://travis-ci.org/profile) and enable your fork. This will run Travis-CI same as on DT and allows you to experiment freely.
 
 #### Large contributions and big changes
@@ -109,6 +109,6 @@ If you plan to start a new definition it could be wise to check the issues and/o
 If you think you need to make big changes to a existing definition it could be handy to review the git history and create a new Issue where you @mention previous authors and see if they agree and/or want to get involved.
 
 #### Merging
-DefinitelyTyped is managed by a group of enthusiasts who volunteer their free time to review and merge the contributions. This means it can potentially take a few days or even a week before someone has the focus+time to look at your PR and merge it. If your contributions stays pending too long or gets buried then feel free to politely ping/bump.
+DefinitelyTyped is managed by a group of enthusiasts who volunteer their free time to review and merge the contributions. This means it can potentially take a few days or up to a week before someone has the focus+time to look at a PR and merge it. If your contributions stays pending and gets buried then feel free to politely ping/bump.
 
 Thanks for contributing!
