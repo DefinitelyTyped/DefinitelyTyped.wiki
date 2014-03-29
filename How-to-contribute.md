@@ -41,7 +41,7 @@ To ensure the quality of `DefinitelyTyped` repository, the typings must meet the
 * Check your code. There are a few way to do this:
     1. Simply compile the test file:
         * `tsc --noImplicitAny your/code.tests.ts`.
-    1. The Run `npm test` before sending your pull request.        
+    1. Run `npm test` before sending your pull request.        
         * If you created new files add them to git so the tester picks them as changes.
         * Tests must be run from the DefinitelyTyped project's root directory.
         * You'll need to run `npm update` once to download the packages required by the test suite.
