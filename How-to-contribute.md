@@ -73,6 +73,11 @@ Example:
     }
 ```
 
+#### Whitespaces
+To be consistent across all **.ts** files, please use **Spaces** (not Tabs) with **indent size of 4** which are the default settings in Visual Studio for TypeScript projects.
+
+> **See:** Visual Studio Tools menu > Options > Text Editor > TypeScript > Tabs
+
 #### Readme
 * Update the README file to put a reference to your definition with the following style:
 
