@@ -6,7 +6,7 @@ A TypeScript declaration file is way of defining the types, functions and parame
 
 ## Contributing
 
-Please see the [contribution guide](wiki/How-to-contribute) for information on how to contribute to this project.
+Please see the [contribution guide](http://definitelytyped.org/guides/contributing.html) at [definitelytyped.org](http://definitelytyped.org/guides/contributing.html) for information on how to contribute to this project..
 
 ## Usage Notes
 
